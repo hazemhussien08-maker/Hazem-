@@ -21,11 +21,6 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Install Android SDK
-        run: |
-          yes | sdkmanager --licenses > /dev/null || true
-          sdkmanager "platforms;android-34" "build-tools;34.0.0"
-
       - name: Extract project
         run: unzip -o Kimbo-Android-Stage4.zip -d .
 
